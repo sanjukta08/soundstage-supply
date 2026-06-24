@@ -1,0 +1,22 @@
+{
+  "name": "soundstage-supply-ux-lab",
+  "version": "1.0.0",
+  "description": "Accessible pro-audio e-commerce frontend prototype with product filtering, cart interactions, compare tools, and A/B-test UI.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "frontend",
+    "ux",
+    "ecommerce",
+    "accessibility",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}

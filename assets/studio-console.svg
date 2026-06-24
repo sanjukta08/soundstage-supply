@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" role="img" aria-labelledby="title desc">
+  <title id="title">Recording studio desk with audio gear</title>
+  <desc id="desc">A stylized desk setup with speakers, headphones, a microphone, and an audio interface.</desc>
+  <rect width="820" height="520" rx="32" fill="#f5f0e8"/>
+  <circle cx="154" cy="110" r="58" fill="#1d3557"/>
+  <circle cx="666" cy="110" r="58" fill="#1d3557"/>
+  <circle cx="154" cy="110" r="24" fill="#f6bd60"/>
+  <circle cx="666" cy="110" r="24" fill="#f6bd60"/>
+  <rect x="230" y="64" width="360" height="230" rx="22" fill="#232946"/>
+  <rect x="258" y="94" width="304" height="154" rx="12" fill="#dbeafe"/>
+  <path d="M282 212c58-82 118-20 164-68 34-35 57-52 90-16" fill="none" stroke="#2a9d8f" stroke-width="12" stroke-linecap="round"/>
+  <rect x="128" y="330" width="564" height="82" rx="18" fill="#9a6b4f"/>
+  <rect x="178" y="290" width="464" height="80" rx="18" fill="#283618"/>
+  <rect x="218" y="314" width="68" height="24" rx="12" fill="#f6bd60"/>
+  <rect x="314" y="314" width="68" height="24" rx="12" fill="#e76f51"/>
+  <rect x="410" y="314" width="68" height="24" rx="12" fill="#2a9d8f"/>
+  <rect x="506" y="314" width="68" height="24" rx="12" fill="#a8dadc"/>
+  <path d="M90 330h640" stroke="#6c584c" stroke-width="16" stroke-linecap="round"/>
+  <path d="M102 412h616" stroke="#463f3a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M612 278c0-54 40-91 84-91s84 37 84 91" fill="none" stroke="#232946" stroke-width="20" stroke-linecap="round"/>
+  <rect x="592" y="262" width="44" height="96" rx="18" fill="#e76f51"/>
+  <rect x="758" y="262" width="44" height="96" rx="18" fill="#e76f51"/>
+  <rect x="48" y="218" width="44" height="126" rx="20" fill="#232946"/>
+  <rect x="34" y="190" width="72" height="48" rx="20" fill="#2a9d8f"/>
+  <path d="M70 344v54" stroke="#232946" stroke-width="12" stroke-linecap="round"/>
+</svg>

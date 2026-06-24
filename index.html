@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SoundStage Supply UX Lab, an accessible pro-audio e-commerce frontend prototype."
+    />
+    <title>SoundStage Supply UX Lab</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to products</a>
+
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#" aria-label="SoundStage Supply home">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>
+            <strong>Sound Stage Supply</strong>
+            <small>Pro audio buying lab</small>
+          </span>
+        </a>
+
+        <div class="nav-actions">
+          <button class="icon-button" id="compareToggle" type="button" aria-expanded="false">
+            <span aria-hidden="true">Cmp</span>
+            <span class="sr-only">Open comparison tray</span>
+            <span class="count-badge" id="compareCount">0</span>
+          </button>
+          <button class="icon-button" id="cartToggle" type="button" aria-expanded="false">
+            <span aria-hidden="true">Cart</span>
+            <span class="sr-only">Open cart</span>
+            <span class="count-badge" id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">UX experiment A</p>
+          <h1 id="heroTitle">Find the right studio gear faster.</h1>
+          <p>
+            A responsive product discovery prototype for musicians, producers, and audio teams
+            who need clear guidance before they buy.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products">Shop curated picks</a>
+            <button class="button ghost" id="experimentButton" type="button">
+              Switch experiment
+            </button>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Featured recording desk setup">
+          <img src="assets/studio-console.svg" alt="" />
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Service highlights">
+        <div>
+          <strong>55-point</strong>
+          <span>inspection checklist</span>
+        </div>
+        <div>
+          <strong>2-day</strong>
+          <span>fast ship options</span>
+        </div>
+        <div>
+          <strong>24/7</strong>
+          <span>setup resources</span>
+        </div>
+      </section>
+
+      <section class="toolbar" aria-label="Product controls">
+        <label class="search-field">
+          <span>Search gear</span>
+          <input id="searchInput" type="search" placeholder="Interface, mic, monitor..." />
+        </label>
+
+        <label>
+          <span>Category</span>
+          <select id="categorySelect">
+            <option value="all">All categories</option>
+            <option value="Interfaces">Interfaces</option>
+            <option value="Microphones">Microphones</option>
+            <option value="Monitors">Monitors</option>
+            <option value="Controllers">Controllers</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Sort</span>
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+            <option value="rating">Highest rated</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="catalog-shell" id="products" aria-labelledby="productsTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Customer-first catalog</p>
+            <h2 id="productsTitle">Recommended studio upgrades</h2>
+          </div>
+          <p id="resultStatus" aria-live="polite">Showing all products</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+    </main>
+
+    <aside class="drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <h2 id="cartTitle">Cart</h2>
+          <button class="icon-button close-drawer" type="button" data-close="cartDrawer">
+            <span aria-hidden="true">X</span>
+            <span class="sr-only">Close cart</span>
+          </button>
+        </div>
+        <div id="cartItems" class="drawer-content"></div>
+        <div class="drawer-footer">
+          <div class="total-row">
+            <span>Estimated total</span>
+            <strong id="cartTotal">$0</strong>
+          </div>
+          <button class="button primary full" type="button">Continue checkout</button>
+        </div>
+      </div>
+    </aside>
+
+    <aside class="drawer" id="compareDrawer" aria-labelledby="compareTitle" aria-hidden="true">
+      <div class="drawer-panel wide">
+        <div class="drawer-header">
+          <h2 id="compareTitle">Compare gear</h2>
+          <button class="icon-button close-drawer" type="button" data-close="compareDrawer">
+            <span aria-hidden="true">X</span>
+            <span class="sr-only">Close comparison tray</span>
+          </button>
+        </div>
+        <div id="compareItems" class="compare-grid drawer-content"></div>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="src/app.js" defer></script>
+  </body>
+</html>
